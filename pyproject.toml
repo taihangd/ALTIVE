@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "altive"
+version = "0.1.0"
+description = "ALTIVE: Cascade-Aware Trajectory View Maintenance with Fallback Slack Indexing"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "PyYAML>=6.0",
+]
+
+[project.urls]
+Repository = "https://github.com/taihangd/ALTIVE"
+
+[tool.setuptools.packages.find]
+include = ["altive*"]

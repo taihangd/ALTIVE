@@ -1,0 +1,28 @@
+# ALTIVE Default Configuration
+
+dataset:
+  stream_file: "./data/stream.npz"
+  verifier_file: ""
+  gt_file: ""
+
+# Stage 1: Fallback Slack Index (FSI) and base trajectory matching
+fsi:
+  k_fb: 5
+  alpha: 0.55
+  dummy_cost: 0.36
+
+# Stage 2: Budgeted hub verification and submodular cascade selection
+hub_verification:
+  budget_ratio: 0.02
+  tau_s: 0.08
+  lambda_cov: 0.12
+
+# Stage 3: Bounded alternating incremental view maintenance
+bounded_ivm:
+  h_max: 6
+  delta_max: 0.35
+
+# Stage 4: Two-pass anchor-guided transit-residual refresh
+transit_refresh:
+  mode: "two_pass"
+  nominal_window_sec: 22.5
